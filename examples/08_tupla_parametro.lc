@@ -1,0 +1,4 @@
+-- Função que recebe uma tupla e devolve outra (troca os elementos)
+-- esperado: (true, 7)
+let troca = \p : (Int, Bool) -> (p.1, p.0) in
+troca (7, true)

@@ -1,0 +1,4 @@
+-- Projeção: t.i pega o elemento da posição i (começa em 0)
+-- esperado: 30
+let t = (10, 20, false) in
+if t.2 then 0 else t.0 + t.1

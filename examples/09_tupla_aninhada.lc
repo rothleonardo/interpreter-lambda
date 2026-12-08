@@ -1,0 +1,4 @@
+-- Tupla dentro de tupla e projeções encadeadas
+-- esperado: 8
+let t = (1, (true, 3 + 4)) in
+t.1.1 + t.0
